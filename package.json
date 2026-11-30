@@ -1,0 +1,22 @@
+{
+  "name": "binance-basis-m15-scanner-v2",
+  "version": "2.1.0",
+  "description": "Binance Futures M15 Basis Recovery Scanner",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "axios": "^1.8.4",
+    "dotenv": "^16.5.0",
+    "form-data": "^4.0.2",
+    "p-limit": "^6.2.0",
+    "ws": "^8.23.0"
+  }
+}
