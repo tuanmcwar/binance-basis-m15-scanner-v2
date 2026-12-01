@@ -1,3 +1,4 @@
+
 import { Agent } from "node:https";
 import axios from "axios";
 import FormData from "form-data";
@@ -24,10 +25,29 @@ function getCaption(symbol, strategy) {
   const timeframe = config.TIMEFRAME.toUpperCase();
 
   if (strategy === "EXTREME") {
-    return `💰 ${symbol}.P || BASIS PUMP ${timeframe}`;
+    return `☄️ ${symbol} || BASIS PUMP ${timeframe}`;
   }
 
-  return `💰 ${symbol}.P || FUTURES VS INDEX ${timeframe}`;
+  return `☄️ ${symbol} || FUTURES VS INDEX ${timeframe}`;
+}
+
+// ==========================================
+// COPY SYMBOL BUTTON
+// ==========================================
+
+function getReplyMarkup(symbol) {
+  return {
+    inline_keyboard: [
+      [
+        {
+          text: `📋 ${symbol}`,
+          copy_text: {
+            text: symbol
+          }
+        }
+      ]
+    ]
+  };
 }
 
 // ==========================================
@@ -40,8 +60,10 @@ export async function sendPhoto(
   strategy = "RECOVERY"
 ) {
   const queuedAt = Date.now();
+
   const task = queue.then(async () => {
     log(`[TELEGRAM WAIT] ${symbol} | ${Date.now()-queuedAt}ms | PNG: ${imageBuffer.length} bytes`);
+
     for (let attempt = 0; attempt < 3; attempt++) {
       const form = new FormData();
 
@@ -64,8 +86,15 @@ export async function sendPhoto(
         getCaption(symbol, strategy)
       );
 
+      // COPY SYMBOL BUTTON
+      form.append(
+        "reply_markup",
+        JSON.stringify(getReplyMarkup(symbol))
+      );
+
       try {
         const uploadStarted = Date.now();
+
         const { data } = await telegram.post(
           "/sendPhoto",
           form,
