@@ -1,0 +1,4 @@
+# Binance Basis M15 Scanner V2.2
+Copy your existing .env and data directory (back up data first). Copy your existing assets/fonts directory. Set BASIS_PUMP_POSITIVE_PERCENT=2, BASIS_PUMP_NEGATIVE_PERCENT=4, SCAN_DELAY_SECONDS=10. Old BASIS_POSITIVE_THRESHOLD, BASIS_NEGATIVE_THRESHOLD and RESET settings are ignored. BASIS_EXTREME_ENABLED still controls Pump. Existing Recovery settings remain unchanged.
+Run npm ci, npm test, npm start. Stop the old instance first.
+Pump compares consecutive closed candles; current basis must have the matching sign. No directional lock. Existing state retains processed and sent timestamps, but old pending absolute-threshold alerts are discarded on migration. Recovery state is unchanged. A missing candle is counted and not evaluated; no new immediate retry mechanism was added. Telegram delivery is unchanged, including the possibility of duplicates if interrupted between successful upload and saving state.

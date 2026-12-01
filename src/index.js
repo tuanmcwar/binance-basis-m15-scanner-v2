@@ -155,11 +155,11 @@ async function main() {
   if (config.BASIS_EXTREME_ENABLED) {
 
     console.log(
-      `Positive Basis  : > +${config.BASIS_POSITIVE_THRESHOLD}%`
+      `Positive delta  : >= +${config.BASIS_PUMP_POSITIVE_PERCENT} pp`
     );
 
     console.log(
-      `Negative Basis  : < ${config.BASIS_NEGATIVE_THRESHOLD}%`
+      `Negative delta  : <= -${config.BASIS_PUMP_NEGATIVE_PERCENT} pp`
     );
 
     console.log(

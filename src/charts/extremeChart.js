@@ -44,25 +44,10 @@ function formatLabel(timestamp) {
 // EXTREME BASIS COLOR
 // ========================================
 
-function getBasisColor(basisRate) {
-
-  if (
-    basisRate >
-    config.BASIS_POSITIVE_THRESHOLD
-  ) {
-
-    return COLORS.positive;
-  }
-
-  if (
-    basisRate <
-    config.BASIS_NEGATIVE_THRESHOLD
-  ) {
-
-    return COLORS.negative;
-  }
-
-  return COLORS.neutral;
+import { pumpSignal } from "../strategies/pumpSignal.js";
+function getBasisColor(previous, current) {
+  const signal = pumpSignal(previous, current, config.INTERVAL_MS, config.BASIS_PUMP_POSITIVE_PERCENT, config.BASIS_PUMP_NEGATIVE_PERCENT);
+  return signal?.direction ? COLORS[signal.direction] : COLORS.neutral;
 }
 
 // ========================================
@@ -233,8 +218,10 @@ export function createExtremeChart(
 
   ctx.font = `bold 32px "${FONT_FAMILY}"`;
 
+  const latestSignal = pumpSignal(candles.at(-2), candles.at(-1), config.INTERVAL_MS, config.BASIS_PUMP_POSITIVE_PERCENT, config.BASIS_PUMP_NEGATIVE_PERCENT);
+  const deltaLabel = latestSignal ? ` | Delta ${latestSignal.change > 0 ? "+" : ""}${latestSignal.change.toFixed(2)} pp` : "";
   ctx.fillText(
-    `${symbol}.P - BASIS PUMP ${config.TIMEFRAME.toUpperCase()}`,
+    `${symbol}.P - BASIS PUMP ${config.TIMEFRAME.toUpperCase()}${deltaLabel}`,
     width / 2,
     headerHeight * 0.38
   );
@@ -257,12 +244,12 @@ export function createExtremeChart(
 
     {
       color: COLORS.positive,
-      label: `Positive Basis > +${config.BASIS_POSITIVE_THRESHOLD}%`
+      label: `Delta >= +${config.BASIS_PUMP_POSITIVE_PERCENT} pp`
     },
 
     {
       color: COLORS.negative,
-      label: `Negative Basis < ${config.BASIS_NEGATIVE_THRESHOLD}%`
+      label: `Delta <= -${config.BASIS_PUMP_NEGATIVE_PERCENT} pp`
     },
 
     {
@@ -452,7 +439,7 @@ export function createExtremeChart(
       `${basis > 0 ? "+" : ""}${basis.toFixed(2)}%`;
 
     const labelColor =
-      getBasisColor(basis);
+      getBasisColor(candles[i - 1], candle);
 
     // ========================================
     // CENTER BETWEEN TWO PRICE POINTS

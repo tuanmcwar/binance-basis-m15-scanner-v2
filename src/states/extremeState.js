@@ -40,39 +40,7 @@ function createDefaultState() {
 
     totalAlerts: 0,
 
-    pendingAlerts: [],
-
-    // ========================================
-    // POSITIVE LOCK STATE
-    // ========================================
-
-    positiveLocked: false,
-
-    positiveLockedAt: 0,
-
-    positiveLockedBasisRate: null,
-
-    positiveLastResetAt: 0,
-
-    positiveLastResetBasisRate: null,
-
-    positiveTotalResets: 0,
-
-    // ========================================
-    // NEGATIVE LOCK STATE
-    // ========================================
-
-    negativeLocked: false,
-
-    negativeLockedAt: 0,
-
-    negativeLockedBasisRate: null,
-
-    negativeLastResetAt: 0,
-
-    negativeLastResetBasisRate: null,
-
-    negativeTotalResets: 0
+    pendingAlerts: []
   };
 }
 
@@ -97,172 +65,17 @@ function validateDirection(direction) {
 // ========================================
 
 function migrateExtremeState() {
-
   let migrated = 0;
-
-  for (const symbol of Object.keys(states)) {
-
-    const oldState = states[symbol];
-
-    if (
-      !oldState ||
-      typeof oldState !== "object" ||
-      Array.isArray(oldState)
-    ) {
-      throw new Error(
-        `Extreme state không hợp lệ: ${symbol}`
-      );
-    }
-
-    const defaultState =
-      createDefaultState();
-
-    const newState = {
-      ...defaultState,
-      ...oldState
-    };
-
-    if (!Array.isArray(newState.pendingAlerts)) {
-
-      throw new Error(
-        `Extreme pendingAlerts không hợp lệ: ${symbol}`
-      );
-    }
-
-    const needsMigration =
-      Object.keys(defaultState).some(
-        key => !(key in oldState)
-      );
-
-    if (!needsMigration) {
-      continue;
-    }
-
-    // ========================================
-    // MIGRATE OLD COMMON LOCK
-    // ========================================
-
-    if (
-      typeof oldState.positiveLocked !== "boolean" ||
-      typeof oldState.negativeLocked !== "boolean"
-    ) {
-
-      const pendingAlert =
-        newState.pendingAlerts.at(-1);
-
-      let oldDirection = null;
-
-      let oldBasisRate = null;
-
-      let oldLockedAt = 0;
-
-      // Phiên bản có khóa chung.
-
-      if (oldState.locked === true) {
-
-        oldDirection =
-          oldState.lockedDirection ||
-          pendingAlert?.direction ||
-          oldState.lastDirection;
-
-        oldBasisRate =
-          oldState.lockedBasisRate ??
-          pendingAlert?.basisRate ??
-          oldState.lastBasisRate ??
-          null;
-
-        oldLockedAt =
-          oldState.lockedAt ||
-          pendingAlert?.detectedAt ||
-          oldState.lastAlertAt ||
-          Date.now();
-
-      // Phiên bản chưa có hệ thống khóa.
-
-      } else if (
-        typeof oldState.locked !== "boolean" &&
-        (
-          pendingAlert ||
-          Number(oldState.lastAlertOpenTime) > 0
-        )
-      ) {
-
-        oldDirection =
-          pendingAlert?.direction ||
-          oldState.lastDirection;
-
-        oldBasisRate =
-          pendingAlert?.basisRate ??
-          oldState.lastBasisRate ??
-          null;
-
-        oldLockedAt =
-          pendingAlert?.detectedAt ||
-          oldState.lastAlertAt ||
-          Date.now();
-      }
-
-      // MIGRATE POSITIVE LOCK
-
-      if (oldDirection === "positive") {
-
-        newState.positiveLocked = true;
-
-        newState.positiveLockedAt =
-          Number(oldLockedAt);
-
-        newState.positiveLockedBasisRate =
-          oldBasisRate;
-      }
-
-      // MIGRATE NEGATIVE LOCK
-
-      if (oldDirection === "negative") {
-
-        newState.negativeLocked = true;
-
-        newState.negativeLockedAt =
-          Number(oldLockedAt);
-
-        newState.negativeLockedBasisRate =
-          oldBasisRate;
-      }
-    }
-
-    // Giữ lại tổng số lần Reset của phiên bản cũ.
-
-    if (
-      Object.hasOwn(oldState, "totalResets") &&
-      !Object.hasOwn(oldState, "legacyTotalResets")
-    ) {
-
-      newState.legacyTotalResets =
-        Number(oldState.totalResets || 0);
-    }
-
-    // ========================================
-    // REMOVE OLD COMMON LOCK FIELDS
-    // ========================================
-
-    delete newState.locked;
-
-    delete newState.lockedAt;
-
-    delete newState.lockedBasisRate;
-
-    delete newState.lockedDirection;
-
-    delete newState.lastResetAt;
-
-    delete newState.lastResetBasisRate;
-
-    delete newState.totalResets;
-
-    states[symbol] = newState;
-
-    migrated++;
+  for (const [symbol, old] of Object.entries(states)) {
+    if (!old || typeof old !== "object" || Array.isArray(old)) throw new Error(`Extreme state không hợp lệ: ${symbol}`);
+    const next = createDefaultState();
+    for (const key of Object.keys(next)) if (Object.hasOwn(old, key)) next[key] = old[key];
+    if (!Array.isArray(next.pendingAlerts)) throw new Error(`Extreme pendingAlerts không hợp lệ: ${symbol}`);
+    // Old absolute-threshold alerts must not be delivered as pump alerts.
+    next.pendingAlerts = next.pendingAlerts.filter(a => Number.isFinite(a.previousBasisRate) && Number.isFinite(a.basisChange));
+    if (JSON.stringify(old) !== JSON.stringify(next)) migrated++;
+    states[symbol] = next;
   }
-
   return migrated;
 }
 
@@ -329,13 +142,9 @@ export function loadExtremeState() {
       `[EXTREME STATE] Đã tải ${stats.total} coin`
     );
 
-    log(
-      `[EXTREME STATE] Positive Locked: ${stats.lockedPositive}`
-    );
 
-    log(
-      `[EXTREME STATE] Negative Locked: ${stats.lockedNegative}`
-    );
+
+
 
   } catch (error) {
 
@@ -421,195 +230,6 @@ export function getExtremeState(symbol) {
 }
 
 // ========================================
-// CHECK EXTREME LOCK
-// ========================================
-
-export function isExtremeLocked(
-  state,
-  direction
-) {
-
-  validateDirection(direction);
-
-  if (direction === "positive") {
-
-    return state.positiveLocked === true;
-  }
-
-  return state.negativeLocked === true;
-}
-
-// ========================================
-// LOCK EXTREME SYMBOL
-// ========================================
-
-export function lockExtremeState(
-  state,
-  alert
-) {
-
-  const direction =
-    alert.direction;
-
-  validateDirection(direction);
-
-  if (
-    isExtremeLocked(
-      state,
-      direction
-    )
-  ) {
-    return false;
-  }
-
-  const basisRate =
-    Number(alert.basisRate);
-
-  if (!Number.isFinite(basisRate)) {
-
-    throw new Error(
-      "Extreme lockedBasisRate không hợp lệ"
-    );
-  }
-
-  const lockedAt = Number(
-    alert.detectedAt || Date.now()
-  );
-
-  // ========================================
-  // LOCK POSITIVE
-  // ========================================
-
-  if (direction === "positive") {
-
-    state.positiveLocked = true;
-
-    state.positiveLockedAt =
-      lockedAt;
-
-    state.positiveLockedBasisRate =
-      basisRate;
-
-    return true;
-  }
-
-  // ========================================
-  // LOCK NEGATIVE
-  // ========================================
-
-  state.negativeLocked = true;
-
-  state.negativeLockedAt =
-    lockedAt;
-
-  state.negativeLockedBasisRate =
-    basisRate;
-
-  return true;
-}
-
-// ========================================
-// UNLOCK EXTREME SYMBOL
-// ========================================
-
-export function unlockExtremeState(
-  state,
-  direction,
-  basisRate,
-  timestamp = Date.now()
-) {
-
-  validateDirection(direction);
-
-  if (
-    !isExtremeLocked(
-      state,
-      direction
-    )
-  ) {
-    return false;
-  }
-
-  if (
-    basisRate === null ||
-    basisRate === undefined
-  ) {
-    return false;
-  }
-
-  const rate =
-    Number(basisRate);
-
-  if (!Number.isFinite(rate)) {
-
-    return false;
-  }
-
-  // ========================================
-  // RESET POSITIVE
-  // ========================================
-
-  if (direction === "positive") {
-
-    // Reset khi Basis < +1%
-
-    if (
-      rate >=
-      config.BASIS_POSITIVE_RESET_PERCENT
-    ) {
-      return false;
-    }
-
-    state.positiveLocked = false;
-
-    state.positiveLockedAt = 0;
-
-    state.positiveLockedBasisRate = null;
-
-    state.positiveLastResetAt =
-      Number(timestamp);
-
-    state.positiveLastResetBasisRate =
-      rate;
-
-    state.positiveTotalResets =
-      Number(state.positiveTotalResets || 0) + 1;
-
-    return true;
-  }
-
-  // ========================================
-  // RESET NEGATIVE
-  // ========================================
-
-  // Reset khi Basis > -2%
-
-  if (
-    rate <=
-    -config.BASIS_NEGATIVE_RESET_PERCENT
-  ) {
-    return false;
-  }
-
-  state.negativeLocked = false;
-
-  state.negativeLockedAt = 0;
-
-  state.negativeLockedBasisRate = null;
-
-  state.negativeLastResetAt =
-    Number(timestamp);
-
-  state.negativeLastResetBasisRate =
-    rate;
-
-  state.negativeTotalResets =
-    Number(state.negativeTotalResets || 0) + 1;
-
-  return true;
-}
-
-// ========================================
 // CHECK DUPLICATE CANDLE
 // ========================================
 
@@ -681,19 +301,6 @@ export function addExtremePendingAlert(
   }
 
   // ========================================
-  // CHECK DIRECTION LOCK
-  // ========================================
-
-  if (
-    isExtremeLocked(
-      state,
-      direction
-    )
-  ) {
-    return false;
-  }
-
-  // ========================================
   // CHECK ALERT ALREADY SENT
   // ========================================
 
@@ -752,15 +359,6 @@ export function addExtremePendingAlert(
     (a, b) =>
       a.candleOpenTime -
       b.candleOpenTime
-  );
-
-  // ========================================
-  // LOCK DIRECTION IMMEDIATELY
-  // ========================================
-
-  lockExtremeState(
-    state,
-    alert
   );
 
   return true;
@@ -858,57 +456,6 @@ export function getExtremeStateStats() {
     negative: values.filter(
       item => item.lastDirection === "negative"
     ).length,
-
-    // ========================================
-    // LOCK STATISTICS
-    // ========================================
-
-    locked: values.filter(
-      item =>
-        item.positiveLocked === true ||
-        item.negativeLocked === true
-    ).length,
-
-    unlocked: values.filter(
-      item =>
-        item.positiveLocked !== true &&
-        item.negativeLocked !== true
-    ).length,
-
-    lockedPositive: values.filter(
-      item =>
-        item.positiveLocked === true
-    ).length,
-
-    lockedNegative: values.filter(
-      item =>
-        item.negativeLocked === true
-    ).length,
-
-    // ========================================
-    // RESET STATISTICS
-    // ========================================
-
-    positiveResets: values.reduce(
-      (sum, item) =>
-        sum + Number(item.positiveTotalResets || 0),
-      0
-    ),
-
-    negativeResets: values.reduce(
-      (sum, item) =>
-        sum + Number(item.negativeTotalResets || 0),
-      0
-    ),
-
-    totalResets: values.reduce(
-      (sum, item) =>
-        sum +
-        Number(item.positiveTotalResets || 0) +
-        Number(item.negativeTotalResets || 0) +
-        Number(item.legacyTotalResets || 0),
-      0
-    ),
 
     // ========================================
     // ALERT STATISTICS

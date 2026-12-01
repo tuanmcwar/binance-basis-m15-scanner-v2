@@ -1,0 +1,4700 @@
+{
+  "BTCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ETHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XRPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XLMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BCHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ETCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LINKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LTCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ADAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XMRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZECUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XTZUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ATOMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IOTAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BNBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VETUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ONTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DASHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NEOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IOSTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "QTUMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "THETAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KNCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZILUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALGOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZRXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COMPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOGEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KAVAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BANDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SNXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "YFIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RLCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CRVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RUNEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SUSHIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EGLDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "UNIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AVAXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KSMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SOLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NEARUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FILUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ENJUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RSRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AAVEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AXSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BELUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SKLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GRTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CHZUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SANDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1INCHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ANKRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RVNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SFPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COTIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CHRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MANAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CELRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALICEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ONEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HOTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HBARUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MTLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OGNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BTCDOMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GTCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000SHIBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IOTXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "C98USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MASKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DYDXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GALAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000XECUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CELOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CTSIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARPAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LPTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PEOPLEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ROSEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DUSKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ENSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FLOWUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IMXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "APEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WOOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "API3USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GMTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JASMYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "INJUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000LUNCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SPELLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LUNA2USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LDOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "APTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FETUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "QNTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MAGICUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ICPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ASTRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MINAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GMXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ACHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CFXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "USDCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LQTYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SSVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CKBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JOEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TLMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XVSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BLURUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000PEPEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EDUUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NMRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SUIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "UMAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MAVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XVGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PENDLEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AGLDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WLDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "YGGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARKMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DODOXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BNTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000FLOKIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CYBERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BICOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BIGTIMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WAXPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "POLYXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RIFUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BSVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CAKEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "POWRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TWTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ORDIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ILVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STEEMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SEIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BEAMXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000BONKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KASUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PYTHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "USTCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SUPERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ONGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GASUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MEMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JTOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000SATSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AUCTIONUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000RATSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ACEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LSKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ONDOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZETAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JUPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RONINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ETHWUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MOVRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STRKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DYMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PIXELUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GLMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AXLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WIFUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MANTAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ETHFIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ENAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BOMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TNSRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SAGAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TAOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PORTALUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "METISUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NOTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TURBOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "REZUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AEVOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RENDERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RAREUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BANANAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SYNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BRETTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SUNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOGSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FLUXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "POLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MEWUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RPLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1MBABYDOGEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LISTAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZROUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FIDAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CATIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NEIROUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HMSTRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000CATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "POPCATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GOATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MOODENGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SAFEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SANTOSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COWUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CETUSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GRASSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DRIFTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ACTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PNUTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BANUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EIGENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AKTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SCRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "THEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CHILLGUYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KAIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ORCAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000000MOGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MOVEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KOMAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VIRTUALUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SPXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MOCAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "1000CHEEMSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MORPHOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AEROUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VANAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PENGUUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "USUALUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RAYSOLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FARTCOINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CGPTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HIVEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AVAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DEXEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LUMIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BIOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALCHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AIXBTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SWARMSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KMNOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SONICUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PHAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GRIFFAINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AVAAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZEREBROUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COOKIEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MELANIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VTHOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ANIMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PIPPINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PROMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SOLVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LAYERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HEIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRUMPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BMTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MUBARAKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VVVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BERAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TSTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GPSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BROCCOLI714USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BROCCOLIF3BUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SHELLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KAITOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "REDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FORMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PLUMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JELLYJELLYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TUTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SIRENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BANANAS31USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ATHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NILUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PARTIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MAVIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FHEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WCTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WALUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PAXGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "INITUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GUNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HYPERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BABYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JSTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CTKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PUNDIXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AIOTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KERNELUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOLOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HAEDALUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ASRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALPINEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BANKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DEEPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SYRUPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOODUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SIGNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SKYAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AGTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AWEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HUMAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SXTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "B2USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SOPHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MERLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NXPCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HYPEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RESOLVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CVCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HOMEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SOONUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SQDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SPKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ICNTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BULLAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IDOLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PUMPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CROSSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TAIKOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NEWTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "VELVETUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MYXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SAHARAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TACUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ERAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CVXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TAGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZORAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TREEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PLAYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TOWNSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NAORISUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PROVEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "INUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CARVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AIOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XNYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SLPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ESPORTSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SAPIENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SOMIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WLFIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BTRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LINEAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HEMIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "QUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FLOCKUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AVNTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "USELESSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SKYUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XPLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XPINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BASUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "UBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZKCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STBLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "0GUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TAKEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BARDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OPENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ASTERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRADOORUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HOLOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BLESSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FLUIDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MIRAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AKEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "HANAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TOSHIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LIGHTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EDENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XANUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FFUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRUTHUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "2ZUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EVAAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LYNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KGENUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GIGGLEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ORDERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "YBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "METUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EULUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NOMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CLOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RECALLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LABUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "4USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "币安人生USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TURTLEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MONUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "APRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KITEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ENSOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CCUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MMTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRUSTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZBTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RIVERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "UAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FOLKSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BLUAIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "JCTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ALLOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CLANKERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BEATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PIEVERSEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ONUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "IRYSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "WETUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "NIGHTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "USUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "RAVEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GUAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STABLEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BREVUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "COLLECTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MAGMAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SENTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "POWERUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CYSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZAMAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FOGOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FRAXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZKPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ACUUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "LITUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "我踏马来了USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ELSAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SKRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SPACEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "FIGHTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BIRBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "INXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MEGAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SPORTFUNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AZTECUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ROBOUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "KATUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "龙虾USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "EDGEUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BSBUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GWEIUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "TRIAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ESPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "XAUTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OPNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PRLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GENIUSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CHIPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MANTRAUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CFGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "AIGENSYNUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BILLUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PHAROSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CTRUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "STARUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "SLXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ZESTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BASEDUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "REUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "ARXUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CAPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "OPGUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DOSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "DATAIPUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GRVTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "牛来USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "BTWUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "MARSCOINUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "哈基米USDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PONSUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "CTUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "PREDICTUSDT": {
+    "lastProcessedOpenTime": 0,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  },
+  "GRAMUSDT": {
+    "lastProcessedOpenTime": 1796113800000,
+    "lastAlertOpenTime": 0,
+    "lastAlertAt": 0,
+    "lastBasisRate": null,
+    "lastDirection": null,
+    "totalAlerts": 0,
+    "pendingAlerts": []
+  }
+}

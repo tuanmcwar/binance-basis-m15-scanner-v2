@@ -542,8 +542,8 @@ export async function runScan(boundary) {
 
       log(
         `[EXTREME CONFIG] ` +
-        `Positive > +${config.BASIS_POSITIVE_THRESHOLD}% | ` +
-        `Negative < ${config.BASIS_NEGATIVE_THRESHOLD}%`
+        `Positive delta >= +${config.BASIS_PUMP_POSITIVE_PERCENT} pp | ` +
+        `Negative delta <= -${config.BASIS_PUMP_NEGATIVE_PERCENT} pp`
       );
     }
 
