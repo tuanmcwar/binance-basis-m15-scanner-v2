@@ -8,7 +8,11 @@ const telegram = axios.create({
   baseURL:
     `https://api.telegram.org/bot${config.TELEGRAM_BOT_TOKEN}`,
 
-  httpsAgent: new Agent({ keepAlive: true, maxSockets: 2 }),
+  httpsAgent: new Agent({
+    keepAlive: true,
+    maxSockets: 2
+  }),
+
   timeout: 60000
 });
 
@@ -25,14 +29,14 @@ function getCaption(symbol, strategy) {
   const timeframe = config.TIMEFRAME.toUpperCase();
 
   if (strategy === "EXTREME") {
-    return `☄️ ${symbol} || BASIS PUMP ${timeframe}`;
+    return `💰 ${symbol}.P || BASIS PUMP ${timeframe}`;
   }
 
-  return `☄️ ${symbol} || FUTURES VS INDEX ${timeframe}`;
+  return `💰 ${symbol}.P || FUTURES VS INDEX ${timeframe}`;
 }
 
 // ==========================================
-// COPY SYMBOL BUTTON
+// COPY SYMBOL BUTTONS
 // ==========================================
 
 function getReplyMarkup(symbol) {
@@ -43,6 +47,12 @@ function getReplyMarkup(symbol) {
           text: `📋 ${symbol}`,
           copy_text: {
             text: symbol
+          }
+        },
+        {
+          text: `📋 ${symbol}.P`,
+          copy_text: {
+            text: `${symbol}.P`
           }
         }
       ]
@@ -86,7 +96,7 @@ export async function sendPhoto(
         getCaption(symbol, strategy)
       );
 
-      // COPY SYMBOL BUTTON
+      // COPY SYMBOL BUTTONS
       form.append(
         "reply_markup",
         JSON.stringify(getReplyMarkup(symbol))
